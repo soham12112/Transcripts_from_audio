@@ -1,0 +1,15 @@
+{
+  "name": "transcripts-from-audio",
+  "version": "1.0.0",
+  "description": "Standalone CLI tool to transcribe audio files to text using Groq or OpenAI Whisper",
+  "type": "module",
+  "main": "src/transcription.ts",
+  "scripts": {
+    "transcribe": "bun run src/cli.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "license": "MIT"
+}
